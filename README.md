@@ -11,8 +11,6 @@ The project focuses on responsive design, creative UI/UX, JavaScript interaction
 🌐 Live Website:  
 https://yourusername.github.io/tony-stark-portfolio/
 
-📂 GitHub Repository:  
-https://github.com/yourusername/tony-stark-portfolio
 
 ---
 
